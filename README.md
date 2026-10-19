@@ -35,9 +35,7 @@ works offline once loaded.
 
 ## Built by Weio
 
-[Weio](https://weio.ai) routes tasks to the most cost-efficient model that passes
-quality - connected to your actual tools. This calculator is one of our free developer
-utilities.
+This calculator is one of our free developer utilities.
 
 ## License
 
