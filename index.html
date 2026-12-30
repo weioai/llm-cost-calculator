@@ -6,7 +6,7 @@
 <title>LLM Token Counter and Inference Cost Calculator - free, no signup</title>
 <meta name="description" content="Free LLM token counter and API cost calculator. Estimate tokens, compare inference costs across Claude, GPT-5 and Gemini, and check context-window fit. No signup, runs entirely in your browser.">
 <meta property="og:title" content="LLM Token Counter and Inference Cost Calculator">
-<meta property="og:description" content="Estimate tokens, compare LLM API costs across 20+ models with dated, sourced list prices, and check context-window fit. Free, client-side, no signup.">
+<meta property="og:description" content="Estimate tokens, compare LLM API costs across 18 models with dated, sourced list prices, and check context-window fit. Free, client-side, no signup.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://weioai.github.io/llm-cost-calculator/">
 <meta property="og:site_name" content="Weio">
@@ -170,7 +170,7 @@
     </svg>
   </div>
   <h1>LLM Token Counter and Inference Cost Calculator</h1>
-  <p class="sub">Estimate tokens, compare API costs across 20+ current models with dated, sourced list prices, and check context-window fit. Free, no signup, runs entirely in your browser - nothing you type leaves this page.</p>
+  <p class="sub">Estimate tokens, compare API costs across 18 models with dated, sourced list prices, and check context-window fit. Free, no signup, runs entirely in your browser - nothing you type leaves this page.</p>
 </header>
 
 <section id="tokens">
@@ -183,13 +183,13 @@
       <div class="stat"><div class="v" id="charCt">0</div><div class="k">Characters</div></div>
       <div class="stat"><div class="v" id="wordCt">0</div><div class="k">Words</div></div>
     </div>
-    <p class="honest">This is an estimate, not exact tokenization. It blends a characters/4 heuristic with a words-based ratio, which tracks byte-pair-encoding (BPE) tokenizers to within roughly 10 percent for typical English prose. Code, non-English text, and unusual formatting can deviate more. Each provider's tokenizer differs - use their official token-counting APIs for exact counts.</p>
+    <p class="honest">This is an estimate, not exact tokenization. It blends a characters/4 heuristic with a words-based ratio. It uses one formula for every model. Anthropic says Claude 4.7 and later make about 30 percent more tokens from the same text than its earlier models, so the count can run low for those. Code, non-English text, and unusual formatting can deviate more. Each provider's tokenizer differs - use their official token-counting APIs for exact counts.</p>
   </div>
 </section>
 
 <section id="cost">
   <h2>2. Inference cost calculator</h2>
-  <p class="hint">Published list prices per 1M tokens, as of 2026-08-27. Sources below.</p>
+  <p class="hint">Published list prices per 1M tokens, as of 2026-08-27. Not updated since: newer models are missing, and some models listed here are no longer on the providers' price pages. Sources below.</p>
   <div class="card">
     <div class="grid">
       <div>
